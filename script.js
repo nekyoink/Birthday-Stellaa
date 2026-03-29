@@ -230,7 +230,7 @@ Happy Birthday!
 
 Today I hope you to feel all the happiness and little miracles that come with being in this world. May all your wishes come true! I truly believe you can overcome any challenge with your amazing strength and spirit.
 
-Thank you for being my friend, even if it's only virtual. You really make my days on Roblox more fun hihihi. I hope this new year of your life brings you more happiness, success, and of course makes you more more beautiful (even though you're already very beautiful!).
+Thank you for being my goo0o0od friend, even if it's only virtual. You really make my days on Roblox more fun hihihi. I hope this new year of your life brings you more happiness, success, and of course makes you more more beautiful (even though you're already very beautiful!><).
 
 I love you so much! (⁠◕⁠ᴗ⁠◕⁠✿⁠)💕💕`;
     
@@ -267,7 +267,7 @@ function skipTypewriter() {
         clearInterval(typewriterInterval);
         const messageContent = document.querySelector('.message-content');
         if (messageContent) {
-            const fullMessage = `Hi Maria Stella,<br><br>Happy Birthday!<br><br>Today I hope you feel all the happiness and little miracles that come with being in this world. May all your wishes come true! I truly believe that you can overcome any challenge with your amazing strength and spirit. <br><br>Thank you for being my friend even if it's only virtual. You really make my days on Roblox more fun hihihi. I hope this new year of your life brings you more happiness, success, and of course makes you more more beautiful (even though you're already very beautiful!). <br><br>I love you so much! (⁠◕⁠ᴗ⁠◕⁠✿⁠)💕`;
+            const fullMessage = `Hi Maria Stella,<br><br>Happy Birthday!<br><br>Today I hope you feel all the happiness and little miracles that come with being in this world. May all your wishes come true! I truly believe that you can overcome any challenge with your amazing strength and spirit. <br><br>Thank you for being my goo0o0od friend even if it's only virtual. You really make my days on Roblox more fun hihihi. I hope this new year of your life brings you more happiness, success, and of course makes you more more beautiful (even though you're already very beautiful!><). <br><br>I love you so much! (⁠◕⁠ᴗ⁠◕⁠✿⁠)💕`;
             messageContent.innerHTML = fullMessage;
             isTyping = false;
             messageContent.scrollTop = messageContent.scrollHeight;
@@ -361,6 +361,22 @@ function startPhotoShow() {
         {
             text: 'cuteee alwaysss💗✨',
             image: './images/foto11.jpeg'
+        },
+        {
+            text: 'cool foto 1❤️❤️❤️',
+            image: './images/foto13.jpeg'
+        },
+        {
+            text: 'lunaa was fairyy haha🧚🤍',
+            image: './images/foto12.jpeg'
+        },
+        {
+            text: 'cool foto 2 hihi❤️‍🔥❤️‍🔥❤️‍🔥',
+            image: './images/foto14.jpeg'
+        },
+        {
+            text: 'alwaysss funn✨',
+            image: './images/foto15.jpeg'
         },
 
     ];
